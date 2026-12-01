@@ -9186,17 +9186,6 @@
     "series_blocked": false
   },
   {
-    "uid": "dp57kfnhr88282vlcj3rvjd20c@google.com",
-    "summary": "UE1 Réseaux et territoires",
-    "start": "vDDDTypes(2026-12-01 12:30:00+00:00, Parameters({}))",
-    "classification": "keep",
-    "rules": [
-      "commun-reseaux-territoires"
-    ],
-    "kept": true,
-    "series_blocked": false
-  },
-  {
     "uid": "5dv17ssa9mbgq535o4tbm890ak@google.com",
     "summary": "UE3 Planification, gouvernance, politiques et action publique",
     "start": "vDDDTypes(2026-12-01 15:30:00+00:00, Parameters({}))",
@@ -9731,6 +9720,17 @@
     "classification": "keep",
     "rules": [
       "donnees-territoriales"
+    ],
+    "kept": true,
+    "series_blocked": false
+  },
+  {
+    "uid": "dp57kfnhr88282vlcj3rvjd20c@google.com",
+    "summary": "UE1 Réseaux et territoires (DST)",
+    "start": "vDDDTypes(2027-01-07 13:00:00+00:00, Parameters({}))",
+    "classification": "keep",
+    "rules": [
+      "commun-reseaux-territoires"
     ],
     "kept": true,
     "series_blocked": false
@@ -10646,6 +10646,33 @@
       "voyage"
     ],
     "kept": true,
+    "series_blocked": false
+  },
+  {
+    "uid": "0ql3aq899kau9j4kltmee5es17@google.com",
+    "summary": "Suivi mémoire M2 TRAME",
+    "start": "vDDDTypes(2027-06-25 07:00:00+00:00, Parameters({}))",
+    "classification": "unknown",
+    "rules": [],
+    "kept": false,
+    "series_blocked": false
+  },
+  {
+    "uid": "1hlrcio68srrd5stddvfbptf04@google.com",
+    "summary": "Bilan de l'année M2 TRAME",
+    "start": "vDDDTypes(2027-06-25 10:00:00+00:00, Parameters({}))",
+    "classification": "unknown",
+    "rules": [],
+    "kept": false,
+    "series_blocked": false
+  },
+  {
+    "uid": "0u89up1kk5rmraud8shn1foari@google.com",
+    "summary": "Conférence annuelle M2 TRAME",
+    "start": "vDDDTypes(2027-06-25 12:00:00+00:00, Parameters({}))",
+    "classification": "unknown",
+    "rules": [],
+    "kept": false,
     "series_blocked": false
   }
 ]

@@ -1,3 +1,15 @@
+# Mémoire de reprise — 2 décembre 2026
+
+## Onglet Cantine dans le calendrier (2 décembre 2026)
+
+- Demande utilisateur : intégrer le menu de la cantine dans un onglet du calendrier (le 19/10 il disait s'occuper de la cantine dans une autre conversation ; la génération du menu — `menu.py`, workflow, secrets myMRS — n'est pas touchée ici).
+- `template.html` : barre d'onglets « 📅 Calendrier / 🍴 Cantine » sous l'en-tête ; tout le calendrier est dans `#calPanel`, le menu dans `#menuPanel` (classes préfixées `mn-` pour ne pas entrer en conflit avec la page). Rendu repris de `template_menu.html` : les tables d'émojis / stations / « Semaine du goût » sont extraites de ce fichier à l'écriture du patch (une seule source de vérité), mais le code du rendu est dupliqué dans `template.html` : à garder synchronisé si `template_menu.html` change.
+- Données : `weekly.py` (`menu_payload`) embarque une copie de `menu.json` dans `<script id="menuData">` (`null` si absent), affichée tout de suite ; l'onglet relit ensuite `menu.json` (`fetch`, `cache:'no-cache'`, le service worker le garde pour le hors connexion) et prend la version la plus récente. Pas de changement du workflow : le menu publié reste `menu.json`/`menu.html`, commités par le même workflow.
+- Comportements : le jour affiché est le premier jour ≥ aujourd'hui (sinon le dernier connu), menu de demain dépliable, alerte si `updatedAt` a plus de 36 h, message « Menu indisponible » sans aucune donnée ; `#cantine` ouvre l'onglet ; le retour à l'onglet Calendrier relance `render()` (les mesures de mise en page ne sont pas valides pendant que le panneau est caché).
+- Vérifié dans Chromium (HTTP local, horloge simulée) : onglets, menu du jour / de demain, navigation, menu périmé (alerte « depuis 5 jours »), `menu.json` plus récent côté serveur relu (jour supplémentaire, badge Semaine du goût), `#cantine` sur mobile sans débordement, aucune donnée, ouverture directe du fichier (`file://`, copie embarquée). Régressions : liste mobile, grille ordinateur et bascule, week-end → semaine suivante, bloc de la semaine transversale, vague de l'atelier. 35 tests Python réussis. Le test « cours du jeudi dans le bloc transversal » est devenu sans objet : « Travail personnel et collectif » a disparu du calendrier source cette semaine-là.
+- État constaté le 02/12 : `menu.json` date du 27/11/2026 à 09:19 (jours 26 et 27/11) ; l'onglet affichera donc l'avertissement « non actualisé » tant que la génération du menu n'aura pas repris (voir la section du 19/10 sur le constat myMRS).
+- L'environnement avait été réinitialisé : dépendances Python réinstallées (`pip install -r requirements.txt`) et scripts de test réécrits. Les outils GitHub MCP ne sont plus disponibles dans cette session : passer par `gh api` (REST).
+
 # Mémoire de reprise — 19 octobre 2026
 
 ## Vue semaine en grille pour ordinateur (19 octobre 2026)

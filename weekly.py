@@ -20,6 +20,15 @@ def local(value):
     return datetime.combine(value, time.min, PARIS)
 
 
+def menu_payload():
+    """Copie de menu.json pour l'onglet Cantine ; la page relit ensuite menu.json pour être à jour."""
+    try:
+        menu = json.loads((ROOT / 'menu.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return 'null'
+    return json.dumps(menu, ensure_ascii=False).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+
+
 def generate(raw, rules, anchor, room_lookup=None):
     encoded, audit = filter_ics(raw, rules)
     monday = anchor - timedelta(days=anchor.weekday())
@@ -50,7 +59,7 @@ def generate(raw, rules, anchor, room_lookup=None):
     # Le contenu distant n'est jamais interprété comme du HTML ou du JavaScript.
     payload = json.dumps(data, ensure_ascii=False).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
     template = (ROOT / 'template.html').read_text(encoding='utf-8')
-    return template.replace('__CALENDAR_DATA__', payload), audit
+    return template.replace('__CALENDAR_DATA__', payload).replace('__MENU_DATA__', menu_payload()), audit
 
 
 def main():

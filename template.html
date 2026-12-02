@@ -36,13 +36,20 @@ body.view-week main{max-width:1280px;padding:24px}body.view-week header p{displa
 .wk-water::after{content:'';position:absolute;top:100%;left:0;width:100%;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='16' viewBox='0 0 240 16'%3E%3Cpath d='M0 0H240V8C220 0 200 0 180 8S140 16 120 8S80 0 60 8S20 16 0 8Z' fill='%2374d6d9' fill-opacity='.18'/%3E%3C/svg%3E") repeat-x}
 .wk-col:not(.wk-today):not(.wk-past) .wk-water,.wk-dry .wk-water{display:none}.wk-past .wk-water,.wk-full .wk-water{top:0;height:100%;background:rgba(106,200,213,.3);animation:none}.wk-past .wk-water::after,.wk-full .wk-water::after{display:none}
 .wk-percent{position:absolute;z-index:3;right:6px;top:0;transform:translateY(-50%);padding:3px 6px;border-radius:999px;background:rgba(255,255,255,.92);color:#15768a;font-size:11px;font-weight:800;white-space:nowrap;box-shadow:0 1px 4px rgba(20,93,106,.12)}.wk-dry .wk-percent{display:none}.wk-full .wk-percent{transform:translateY(-130%)}
-@media(prefers-reduced-motion:reduce){.wk-water{animation:none}}</style></head><body><main>
+@media(prefers-reduced-motion:reduce){.wk-water{animation:none}}.tabs{display:flex;gap:6px;margin:18px 0 0;border-bottom:1px solid #dce4de}.tabs button{border:0;border-bottom:3px solid transparent;border-radius:10px 10px 0 0;background:transparent;padding:10px 16px;font-weight:700;color:#566b6d}.tabs button[aria-selected=true]{color:#137565;border-bottom-color:#41aec5;background:#fff}
+#menuPanel{max-width:520px}.mn-nav{display:flex;gap:6px;margin:16px 0 4px}#menuPanel h2{margin:12px 0;font-size:21px;line-height:1.25}
+.mn-card{margin:0 0 12px;padding:14px 14px 6px;border:1px solid #d9e4df;border-radius:16px;background:#fff;box-shadow:0 1px 2px rgba(23,46,50,.04)}.mn-card h3{margin:0 0 6px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#397266}
+.mn-dish{--tint:#e8efec;--ink:#5d7a73;display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid #edf2ef}.mn-card h3+.mn-dish{border-top:0}.mn-tile{flex:0 0 44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:23px;line-height:1;background:var(--tint)}
+.mn-text{min-width:0}.mn-type{font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--ink)}.mn-label{font-size:15px;line-height:1.35;overflow-wrap:anywhere}.mn-badge{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:#fdeccd;color:#8a5a00;font-size:10.5px;font-weight:700;letter-spacing:0;text-transform:none;white-space:nowrap}
+.mn-green{--tint:#dff2e3;--ink:#2f7a4a}.mn-blue{--tint:#dcecf7;--ink:#2b6f9e}.mn-orange{--tint:#fbe3d6;--ink:#b4501f}.mn-red{--tint:#fbdede;--ink:#b03a3a}.mn-purple{--tint:#e9e1f5;--ink:#6a4aa3}.mn-amber{--tint:#fbefcf;--ink:#9a6b00}
+.mn-next{margin-top:14px}.mn-next summary{cursor:pointer;padding:6px 0 10px;font-size:13px;font-weight:700;color:#5d7a73}.mn-next .mn-card{background:rgba(255,255,255,.6)}.mn-foot{margin:16px 0 0;font-size:12px;color:#5d7a73}.mn-foot a{color:inherit}
+.mn-warn{margin:0 0 12px;padding:9px 12px;border-radius:12px;background:#fdeccd;color:#8a5a00;font-size:12.5px;line-height:1.4}</style></head><body><main>
 <header><div class="eyebrow">M2 TRAME / TRANSPORTS & MOBILITÉS</div><h1>Ma semaine de cours.</h1><p>Le programme de Maxime, jour par jour : socle commun et enseignements attribués. Horaires en heure de Paris.</p></header>
-<nav aria-label="Choisir une semaine"><button id="prev" aria-label="Semaine précédente">←</button><button id="today">Cette semaine</button><label for="date">Date</label><input id="date" type="date"><button id="next" aria-label="Semaine suivante">→</button><button id="view" aria-label="Changer de vue">Vue semaine</button></nav>
+<div class="tabs" role="tablist" aria-label="Sections"><button role="tab" id="tabCal" aria-selected="true">📅 Calendrier</button><button role="tab" id="tabMenu" aria-selected="false">🍴 Cantine</button></div><div id="calPanel"><nav aria-label="Choisir une semaine"><button id="prev" aria-label="Semaine précédente">←</button><button id="today">Cette semaine</button><label for="date">Date</label><input id="date" type="date"><button id="next" aria-label="Semaine suivante">→</button><button id="view" aria-label="Changer de vue">Vue semaine</button></nav>
 <h2 id="range"></h2><div id="stats" aria-live="polite"></div><div class="grid" id="days"></div><div class="wk" id="weekGrid" hidden></div>
 <div class="notice">Seuls les cours identifiés sont affichés. Un intitulé non reconnu reste masqué par prudence. Une semaine vide ne garantit pas l’absence de cours.</div>
 <footer id="footer"></footer><p><a href="https://calendar.google.com/calendar/ical/m2.tm.orga%40gmail.com/public/basic.ics">Consulter la source commune</a></p>
-</main><script type="application/json" id="data">__CALENDAR_DATA__</script><script>
+</div><section id="menuPanel" hidden aria-label="Menu de la cantine"><div class="mn-nav"><button id="mnPrev" aria-label="Jour précédent">←</button><button id="mnToday">Aujourd’hui</button><button id="mnNext" aria-label="Jour suivant">→</button></div><h2 id="mnTitle"></h2><div id="mnAlert"></div><div id="mnMenu" aria-live="polite"></div><div id="mnAfter" class="mn-next"></div><p id="mnFoot" class="mn-foot"></p></section></main><script type="application/json" id="data">__CALENDAR_DATA__</script><script type="application/json" id="menuData">__MENU_DATA__</script><script>
 'use strict';
 const data=JSON.parse(document.getElementById('data').textContent);
 const $=id=>document.getElementById(id), parse=s=>new Date(s+'T12:00:00Z'), iso=d=>d.toISOString().slice(0,10);
@@ -303,7 +310,78 @@ $('today').onclick=()=>showToday(true);
 $('view').onclick=()=>{choice=currentView()==='week'?'list':'week';try{localStorage.setItem('view',choice);}catch(e){}render();};
 wideScreen.addEventListener('change',()=>{if(!choice)render();});
 $('footer').textContent='Données actualisées le '+data.updated+' · '+data.kept+' événements retenus sur '+data.total+' dans la source · '+data.unknown+' intitulés non reconnus (événements). La page hébergée est reconstruite toutes les 6 heures ; une copie téléchargée reste un instantané.';
+// Onglet « Cantine » : le menu publié (menu.json), avec le même rendu que menu.html.
+// Une copie embarquée s'affiche tout de suite (même hors connexion), puis menu.json est relu pour être à jour.
+const MN_STATIONS=[[/saine/,'🥗','green'],[/marche/,'🐟','blue'],[/bbq|grill/,'🔥','orange'],[/trattoria|pasta/,'🍝','red'],
+ [/bistro/,'🍷','purple'],[/comptoir/,'🥘','amber'],[/dessert/,'🍰','amber'],[/entree/,'🥗','green']];
+const MN_DISHES=[[/pizza/,'🍕'],[/burger/,'🍔'],[/friday/,'🎉'],[/salade/,'🥗'],[/quiche|tarte|tourte/,'🥧'],
+ [/vegetal|vegetarien|vegan|lentille|pois chiche|falafel|tofu/,'🌱'],
+ [/pates|spaghetti|tagliatelle|lasagne|agnolon|raviol|gnocchi|penne|macaroni|tortellini/,'🍝'],
+ [/cabillaud|colin|\blieu\b|saumon|poisson|merlu|thon|crevette|truite|dorade|haddock|moule/,'🐟'],
+ [/steak|boeuf|entrecote|hache|bourguignon|veau|paupiette|rumsteck|bavette/,'🥩'],
+ [/poulet|dinde|volaille|canard|pintade|escalope/,'🍗'],[/saucisse|knack|merguez|chipolata/,'🌭'],
+ [/jambon|lard|bacon|porc/,'🥓'],[/agneau|lapin|navarin|gigot/,'🍖'],[/oeuf|omelette|brouillade|frittata/,'🍳'],
+ [/\briz\b|risotto|paella|pilaf/,'🍚'],[/soupe|veloute|potage|bouillon/,'🍲'],[/fromage/,'🧀'],
+ [/gratin|puree|pomme de terre|parmentier|frites/,'🥔'],[/fruit|compote|\bpomme\b|poire|banane/,'🍎'],
+ [/gateau|mousse|creme|flan|brownie|cookie|tiramisu/,'🍰']];
+const MN_TASTE=/^\s*semaine du go[uû]t\s*:?\s*/i;
+const mnNorm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(), mnDay=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'}), mnAt=s=>new Date(s+'T12:00:00Z');
+let menuData=null, menuIndex=0;
+try{const embedded=JSON.parse(document.getElementById('menuData').textContent);if(embedded&&Array.isArray(embedded.days)&&embedded.days.length)menuData=embedded;}catch(e){}
+function mnLook(item){const station=MN_STATIONS.find(s=>s[0].test(mnNorm(item.type)))||[null,'🍽️',''], dish=MN_DISHES.find(d=>d[0].test(mnNorm(item.label)));return {emoji:dish?dish[1]:station[1],color:station[2]};}
+function mnName(dateKey,todayKey){
+ const plus=n=>dayKey(new Date(mnAt(todayKey).getTime()+n*86400000)), full=mnDay.format(mnAt(dateKey));
+ if(dateKey===todayKey)return '🍽️ Aujourd’hui · '+full;
+ if(dateKey===plus(1))return '🥐 Demain · '+full;
+ return '📅 '+full.charAt(0).toUpperCase()+full.slice(1);
+}
+function mnCards(day){
+ const frag=document.createDocumentFragment();
+ for(const restaurant of day.restaurants){
+  const card=node('section','','mn-card');card.append(node('h3','🏫 '+restaurant.name));
+  for(const item of restaurant.items){
+   const {emoji,color}=mnLook(item), taste=MN_TASTE.test(item.label), row=node('div','','mn-dish'+(color?' mn-'+color:''));
+   const tile=node('span',emoji,'mn-tile'), text=node('div','','mn-text'), type=node('div','','mn-type');tile.setAttribute('aria-hidden','true');
+   if(item.type)type.append(item.type);
+   if(taste)type.append(node('span','🎨 Semaine du goût','mn-badge'));
+   if(item.type||taste)text.append(type);
+   text.append(node('div',item.label.replace(MN_TASTE,''),'mn-label'));
+   row.append(tile,text);card.append(row);
+  }
+  frag.append(card);
+ }
+ return frag;
+}
+function mnPick(){const days=menuData.days, today=dayKey(new Date()), found=days.findIndex(d=>d.date>=today);menuIndex=found<0?days.length-1:found;}
+function mnShow(){
+ const foot=$('mnFoot'), alert=$('mnAlert');alert.replaceChildren();foot.replaceChildren();
+ if(!menuData){$('mnTitle').textContent='🍴 Menu indisponible';$('mnMenu').replaceChildren(node('p','Le menu de la cantine n’est pas disponible pour le moment.','mn-warn'));$('mnAfter').replaceChildren();$('mnPrev').disabled=true;$('mnNext').disabled=true;return;}
+ const days=menuData.days, todayKey=dayKey(new Date()), day=days[menuIndex];
+ $('mnTitle').textContent=mnName(day.date,todayKey);$('mnMenu').replaceChildren(mnCards(day));$('mnAfter').replaceChildren();
+ const upcoming=days[menuIndex+1];
+ if(upcoming&&day.date>=todayKey){const more=node('details','');more.append(node('summary',mnName(upcoming.date,todayKey)),mnCards(upcoming));$('mnAfter').append(more);}
+ $('mnPrev').disabled=menuIndex<=0;$('mnNext').disabled=menuIndex>=days.length-1;
+ const age=menuData.updatedAt?(Date.now()-new Date(menuData.updatedAt).getTime())/36e5:0;
+ if(age>36){const d=Math.floor(age/24);alert.append(node('p','⚠️ Menu non actualisé depuis '+d+' jour'+(d>1?'s':'')+' : la connexion à myMRS a échoué. Le dernier menu connu est affiché.','mn-warn'));}
+ foot.append('🔄 Mis à jour le '+menuData.updated+' · ');const link=node('a','myMRS');link.href='https://www.mymrs.fr/home';link.target='_blank';link.rel='noopener';foot.append(link);
+}
+async function refreshMenu(){
+ mnShow();
+ try{const response=await fetch('menu.json',{cache:'no-cache'});if(response.ok){const fresh=await response.json();if(fresh&&Array.isArray(fresh.days)&&fresh.days.length)menuData=fresh;}}catch(e){}
+ if(menuData)mnPick();mnShow();
+}
+$('mnPrev').onclick=()=>{menuIndex=Math.max(0,menuIndex-1);mnShow();};
+$('mnNext').onclick=()=>{menuIndex=Math.min(menuData.days.length-1,menuIndex+1);mnShow();};
+$('mnToday').onclick=()=>{if(menuData){mnPick();mnShow();}};
+function showTab(name){
+ const menu=name==='menu';
+ $('calPanel').hidden=menu;$('menuPanel').hidden=!menu;$('tabCal').setAttribute('aria-selected',String(!menu));$('tabMenu').setAttribute('aria-selected',String(menu));
+ try{history.replaceState(null,'',menu?'#cantine':location.pathname+location.search);}catch(e){}
+ if(menu){if(menuData)mnPick();refreshMenu();}else render();
+}
+$('tabCal').onclick=()=>showTab('cal');$('tabMenu').onclick=()=>showTab('menu');
 showToday();
+if(location.hash==='#cantine')showTab('menu');
 setInterval(()=>{if(dayKey(new Date())!==renderedDay){renderedDay=dayKey(new Date());render();}else updateDayProgress();},1000);
 let renderedDay=dayKey(new Date());
 document.fonts.ready.then(updateDayProgress);

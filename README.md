@@ -51,6 +51,8 @@ La page contient 25 semaines : douze avant et douze après la semaine choisie. L
 
 `menu.py` se connecte à myMRS, récupère le planning des repas et produit `menu.html`, une page étroite prévue pour être intégrée dans Notion. Seuls les plats sont publiés : ni nom, ni solde, ni badge. L'étape du workflow est facultative : sans secrets ou en cas d'échec, le calendrier est publié normalement et le dernier menu en ligne reste en place.
 
+**Onglet « Cantine » dans le calendrier.** La page du calendrier a deux onglets, « 📅 Calendrier » et « 🍴 Cantine ». L'onglet Cantine affiche le même menu que `menu.html` (émojis, couleurs par station, badge « Semaine du goût », jour précédent / suivant, menu de demain dépliable, avertissement si le menu n'est pas actualisé depuis plus de 36 h). Les règles d'émojis et de couleurs sont reprises de `template_menu.html` au moment de la génération du code de l'onglet. `weekly.py` embarque une copie de `menu.json` dans la page (affichage immédiat, même hors connexion), puis la page relit `menu.json` à l'ouverture de l'onglet pour être à jour sans attendre une régénération. `#cantine` à la fin de l'adresse ouvre directement l'onglet. `menu.html` (pour Notion) et le workflow du menu ne sont pas modifiés.
+
 Accès, par ordre de préférence (Settings → Secrets and variables → Actions) :
 
 1. `MYMRS_LOGIN` + `MYMRS_PASSWORD`, durable. Si le mot de passe commence par un caractère spécial et que le champ le refuse, fournir `MYMRS_PASSWORD_HEX` à la place : le mot de passe en hexadécimal. Dans la console du navigateur : `[...new TextEncoder().encode(prompt('Mot de passe ?'))].map(b=>b.toString(16).padStart(2,'0')).join('')`.

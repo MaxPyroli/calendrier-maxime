@@ -1,37 +1,135 @@
 {
  "days": [
   {
-   "date": "2026-11-26",
+   "date": "2026-12-07",
    "restaurants": [
     {
      "name": "Restaurant Principal",
      "items": [
       {
        "type": "Saine Attitude",
-       "label": "Croziflette aux poireaux & au citron"
+       "label": "Gratin de crozets au tofu & légumes"
       },
       {
        "type": "Le Marché",
-       "label": "Colin d'Alaska aux agrumes"
+       "label": "Pavé de merlu au basilic"
       },
       {
        "type": "BBQ & Co",
-       "label": "Filet de poulet"
+       "label": "Steak haché de veau à l'échalote"
+      },
+      {
+       "type": "Trattoria",
+       "label": "Galette de quinoa à la provençale"
       },
       {
        "type": "Bistronomie",
-       "label": "Galette jambon, champignons et fromage"
+       "label": "Boeuf Bouguignon"
       },
       {
        "type": "Les Comptoirs",
-       "label": "Carbonade de joue de bœuf"
+       "label": "Mafé au poulet"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-12-08",
+   "restaurants": [
+    {
+     "name": "Restaurant Principal",
+     "items": [
+      {
+       "type": "Saine Attitude",
+       "label": "Oeufs brouillés cuits crémeux aux champignons"
+      },
+      {
+       "type": "Le Marché",
+       "label": "Pavé de thon, vièrge de légumes"
+      },
+      {
+       "type": "BBQ & Co",
+       "label": "Bavette d'Aloyau"
+      },
+      {
+       "type": "Trattoria",
+       "label": "Risotto d'épautre aux petits légumes"
+      },
+      {
+       "type": "Bistronomie",
+       "label": "Couscous (Merguez, poulet, boule boeuf)"
+      },
+      {
+       "type": "Les Comptoirs",
+       "label": "Sauté de porc à la moutarde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "restaurants": [
+    {
+     "name": "Restaurant Principal",
+     "items": [
+      {
+       "type": "Saine Attitude",
+       "label": "Patate douce façon Tikka Massala"
+      },
+      {
+       "type": "Le Marché",
+       "label": "Lieu noir au persil et citron"
+      },
+      {
+       "type": "BBQ & Co",
+       "label": "steak haché"
+      },
+      {
+       "type": "Trattoria",
+       "label": "Tarte fine chèvre, oignons et miel"
+      },
+      {
+       "type": "Bistronomie",
+       "label": "Travers de porc BBQ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "restaurants": [
+    {
+     "name": "Restaurant Principal",
+     "items": [
+      {
+       "type": "Saine Attitude",
+       "label": "Menu végé : Gratin de butternut au bleu"
+      },
+      {
+       "type": "BBQ & Co",
+       "label": "Menu végé : Knack végétal"
+      },
+      {
+       "type": "Trattoria",
+       "label": "Menu végé : Bourguignon de champignons"
+      },
+      {
+       "type": "Bistronomie",
+       "label": "Menu végé : Burger végé & bacon végétal"
+      },
+      {
+       "type": "Les Comptoirs",
+       "label": "Menu végé : Dhal de lentilles corail aux petits légumes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
    "restaurants": [
     {
      "name": "Restaurant Principal",
@@ -42,13 +140,13 @@
       },
       {
        "type": "Trattoria",
-       "label": "Pizza bolognaise"
+       "label": "Pizza poulet barbecue"
       }
      ]
     }
    ]
   }
  ],
- "updated": "27/11/2026 à 09:19",
- "updatedAt": "2026-11-27T09:19+01:00"
+ "updated": "07/12/2026 à 17:50",
+ "updatedAt": "2026-12-07T17:50+01:00"
 }

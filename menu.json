@@ -1,40 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-08",
-   "restaurants": [
-    {
-     "name": "Restaurant Principal",
-     "items": [
-      {
-       "type": "Saine Attitude",
-       "label": "Oeufs brouillés cuits crémeux aux champignons"
-      },
-      {
-       "type": "Le Marché",
-       "label": "Pavé de thon, vièrge de légumes"
-      },
-      {
-       "type": "BBQ & Co",
-       "label": "Bavette d'Aloyau"
-      },
-      {
-       "type": "Trattoria",
-       "label": "Risotto d'épautre aux petits légumes"
-      },
-      {
-       "type": "Bistronomie",
-       "label": "Couscous (Merguez, poulet, boule boeuf)"
-      },
-      {
-       "type": "Les Comptoirs",
-       "label": "Sauté de porc à la moutarde"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-09",
    "restaurants": [
     {
@@ -109,6 +75,6 @@
    ]
   }
  ],
- "updated": "09/12/2026 à 21:46",
- "updatedAt": "2026-12-09T21:46+01:00"
+ "updated": "10/12/2026 à 15:23",
+ "updatedAt": "2026-12-10T15:23+01:00"
 }

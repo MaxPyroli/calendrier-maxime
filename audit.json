@@ -10197,13 +10197,11 @@
   },
   {
     "uid": "l39kpk0ernpcpqhj4tg1sqrhlk@google.com",
-    "summary": "Séminaire pro",
+    "summary": "Séminaire d'accompagement mémoire?",
     "start": "vDDDTypes(2027-02-09 08:00:00+00:00, Parameters({}))",
-    "classification": "keep",
-    "rules": [
-      "seminaire-pro"
-    ],
-    "kept": true,
+    "classification": "unknown",
+    "rules": [],
+    "kept": false,
     "series_blocked": false
   },
   {
@@ -10340,13 +10338,11 @@
   },
   {
     "uid": "p3nr3m9bjsv767d614gg0usmm0@google.com",
-    "summary": "Séminaire pro",
+    "summary": "Séminaire d'accompagement mémoire?",
     "start": "vDDDTypes(2027-02-16 08:00:00+00:00, Parameters({}))",
-    "classification": "keep",
-    "rules": [
-      "seminaire-pro"
-    ],
-    "kept": true,
+    "classification": "unknown",
+    "rules": [],
+    "kept": false,
     "series_blocked": false
   },
   {
@@ -10461,13 +10457,11 @@
   },
   {
     "uid": "80tsck208ooivkisl5fe6ur4jg@google.com",
-    "summary": "Séminaire pro",
+    "summary": "Séminaire d'accompagement mémoire?",
     "start": "vDDDTypes(2027-02-23 08:30:00+00:00, Parameters({}))",
-    "classification": "keep",
-    "rules": [
-      "seminaire-pro"
-    ],
-    "kept": true,
+    "classification": "unknown",
+    "rules": [],
+    "kept": false,
     "series_blocked": false
   },
   {

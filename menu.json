@@ -1,36 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-09",
-   "restaurants": [
-    {
-     "name": "Restaurant Principal",
-     "items": [
-      {
-       "type": "Saine Attitude",
-       "label": "Patate douce façon Tikka Massala"
-      },
-      {
-       "type": "Le Marché",
-       "label": "Lieu noir au persil et citron"
-      },
-      {
-       "type": "BBQ & Co",
-       "label": "steak haché"
-      },
-      {
-       "type": "Trattoria",
-       "label": "Tarte fine chèvre, oignons et miel"
-      },
-      {
-       "type": "Bistronomie",
-       "label": "Travers de porc BBQ"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-10",
    "restaurants": [
     {
@@ -75,6 +45,6 @@
    ]
   }
  ],
- "updated": "10/12/2026 à 15:23",
- "updatedAt": "2026-12-10T15:23+01:00"
+ "updated": "11/12/2026 à 10:10",
+ "updatedAt": "2026-12-11T10:10+01:00"
 }

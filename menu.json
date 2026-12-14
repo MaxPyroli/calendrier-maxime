@@ -1,37 +1,131 @@
 {
  "days": [
   {
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "restaurants": [
     {
      "name": "Restaurant Principal",
      "items": [
       {
        "type": "Saine Attitude",
-       "label": "Menu végé : Gratin de butternut au bleu"
+       "label": "Omelette parmentière"
+      },
+      {
+       "type": "Le Marché",
+       "label": "Colin d'Alaska au beurre Nantais"
       },
       {
        "type": "BBQ & Co",
-       "label": "Menu végé : Knack végétal"
-      },
-      {
-       "type": "Trattoria",
-       "label": "Menu végé : Bourguignon de champignons"
+       "label": "Saucisse de Francfort sauce moutarde"
       },
       {
        "type": "Bistronomie",
-       "label": "Menu végé : Burger végé & bacon végétal"
+       "label": "Cuisse de canard confit"
       },
       {
        "type": "Les Comptoirs",
-       "label": "Menu végé : Dhal de lentilles corail aux petits légumes"
+       "label": "Emincé de boeuf au paprika"
       }
      ]
     }
    ]
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-15",
+   "restaurants": [
+    {
+     "name": "Restaurant Principal",
+     "items": [
+      {
+       "type": "Saine Attitude",
+       "label": "Menu de Noël : Suprême de volaille fermière rôti au beurre 1/2 sel - sauce poulette à la truffe"
+      },
+      {
+       "type": "Le Marché",
+       "label": "Menu de Noël : Pavé de sandre rôti, beurre blanc Champenois, fricassées de girolles"
+      },
+      {
+       "type": "BBQ & Co",
+       "label": "Menu de Noël : Entrecôte"
+      },
+      {
+       "type": "Trattoria",
+       "label": "Menu de Noël : Pavé de céleri rave rôti au beurre noisette, crémeus de céleri"
+      },
+      {
+       "type": "Bistronomie",
+       "label": "Menu de Noël : Sauté de cerf - sauce poivrade aux myrtilles"
+      },
+      {
+       "type": "Les Comptoirs",
+       "label": "Menu de Noël : Poitrine de veau fondante, poires confites au gingembre et jus réduit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "restaurants": [
+    {
+     "name": "Restaurant Principal",
+     "items": [
+      {
+       "type": "Le Marché",
+       "label": "Pavé de lieu noir"
+      },
+      {
+       "type": "BBQ & Co",
+       "label": "Haché de veau"
+      },
+      {
+       "type": "Trattoria",
+       "label": "Mac and cheese"
+      },
+      {
+       "type": "Bistronomie",
+       "label": "Cheesburger / Frites"
+      },
+      {
+       "type": "Les Comptoirs",
+       "label": "Osso bucco de dinde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "restaurants": [
+    {
+     "name": "Restaurant Principal",
+     "items": [
+      {
+       "type": "Le Marché",
+       "label": "Colin au citron"
+      },
+      {
+       "type": "BBQ & Co",
+       "label": "Hampe de boeuf à l'échalote"
+      },
+      {
+       "type": "Trattoria",
+       "label": "Pâtes ricotta épinard"
+      },
+      {
+       "type": "Bistronomie",
+       "label": "Rôti de veau à l'aïl"
+      },
+      {
+       "type": "Les Comptoirs",
+       "label": "Sauté de porc au chorizo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "restaurants": [
     {
      "name": "Restaurant Principal",
@@ -39,12 +133,16 @@
       {
        "type": "Saine Attitude",
        "label": "Friday Lunch"
+      },
+      {
+       "type": "Trattoria",
+       "label": "Pizza poulet barbecue"
       }
      ]
     }
    ]
   }
  ],
- "updated": "11/12/2026 à 10:10",
- "updatedAt": "2026-12-11T10:10+01:00"
+ "updated": "14/12/2026 à 08:47",
+ "updatedAt": "2026-12-14T08:47+01:00"
 }

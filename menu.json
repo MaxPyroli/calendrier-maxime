@@ -1,36 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-14",
-   "restaurants": [
-    {
-     "name": "Restaurant Principal",
-     "items": [
-      {
-       "type": "Saine Attitude",
-       "label": "Omelette parmentière"
-      },
-      {
-       "type": "Le Marché",
-       "label": "Colin d'Alaska au beurre Nantais"
-      },
-      {
-       "type": "BBQ & Co",
-       "label": "Saucisse de Francfort sauce moutarde"
-      },
-      {
-       "type": "Bistronomie",
-       "label": "Cuisse de canard confit"
-      },
-      {
-       "type": "Les Comptoirs",
-       "label": "Emincé de boeuf au paprika"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-15",
    "restaurants": [
     {
@@ -143,6 +113,6 @@
    ]
   }
  ],
- "updated": "15/12/2026 à 11:00",
- "updatedAt": "2026-12-15T11:00+01:00"
+ "updated": "16/12/2026 à 06:54",
+ "updatedAt": "2026-12-16T06:54+01:00"
 }

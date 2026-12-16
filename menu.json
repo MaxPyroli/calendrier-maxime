@@ -1,40 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-15",
-   "restaurants": [
-    {
-     "name": "Restaurant Principal",
-     "items": [
-      {
-       "type": "Saine Attitude",
-       "label": "Menu de Noël : Suprême de volaille fermière rôti au beurre 1/2 sel - sauce poulette à la truffe"
-      },
-      {
-       "type": "Le Marché",
-       "label": "Menu de Noël : Pavé de sandre rôti, beurre blanc Champenois, fricassées de girolles"
-      },
-      {
-       "type": "BBQ & Co",
-       "label": "Menu de Noël : Entrecôte"
-      },
-      {
-       "type": "Trattoria",
-       "label": "Menu de Noël : Pavé de céleri rave rôti au beurre noisette, crémeus de céleri"
-      },
-      {
-       "type": "Bistronomie",
-       "label": "Menu de Noël : Sauté de cerf - sauce poivrade aux myrtilles"
-      },
-      {
-       "type": "Les Comptoirs",
-       "label": "Menu de Noël : Poitrine de veau fondante, poires confites au gingembre et jus réduit"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-16",
    "restaurants": [
     {
@@ -113,6 +79,6 @@
    ]
   }
  ],
- "updated": "16/12/2026 à 18:07",
- "updatedAt": "2026-12-16T18:07+01:00"
+ "updated": "17/12/2026 à 00:59",
+ "updatedAt": "2026-12-17T00:59+01:00"
 }

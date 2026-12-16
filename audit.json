@@ -9496,7 +9496,7 @@
   {
     "uid": "6l0m794u09o00jn3rpn312i1fg@google.com",
     "summary": "Transition",
-    "start": "vDDDTypes(2026-12-16 11:30:00+00:00, Parameters({}))",
+    "start": "vDDDTypes(2026-12-16 11:45:00+00:00, Parameters({}))",
     "classification": "keep",
     "rules": [
       "commun-transitions"
@@ -9610,17 +9610,6 @@
     "classification": "exclude",
     "rules": [
       "mobilite-monde"
-    ],
-    "kept": false,
-    "series_blocked": false
-  },
-  {
-    "uid": "r53gcvlrqclahmhgnlg0c7fo18@google.com",
-    "summary": "Modèles économiques et sobriété",
-    "start": "vDDDTypes(2027-01-05 12:00:00+00:00, Parameters({}))",
-    "classification": "exclude",
-    "rules": [
-      "ris"
     ],
     "kept": false,
     "series_blocked": false
@@ -9764,17 +9753,6 @@
     "classification": "exclude",
     "rules": [
       "ris-high-low-tech"
-    ],
-    "kept": false,
-    "series_blocked": false
-  },
-  {
-    "uid": "5vuaf53thsspgkgnlolmkd48uo@google.com",
-    "summary": "Modèles économiques et sobriété",
-    "start": "vDDDTypes(2027-01-12 12:00:00+00:00, Parameters({}))",
-    "classification": "exclude",
-    "rules": [
-      "ris"
     ],
     "kept": false,
     "series_blocked": false
@@ -9925,7 +9903,7 @@
   {
     "uid": "i4ig2sa3r97hvohjuau8jbbur4@google.com",
     "summary": "Modèles économiques et sobriété",
-    "start": "vDDDTypes(2027-01-19 13:00:00+00:00, Parameters({}))",
+    "start": "vDDDTypes(2027-01-19 12:15:00+00:00, Parameters({}))",
     "classification": "exclude",
     "rules": [
       "ris"
@@ -10077,7 +10055,7 @@
   {
     "uid": "uvmkfj24anm6nj8m16d1v1egag@google.com",
     "summary": "Modèles économiques et sobriété",
-    "start": "vDDDTypes(2027-01-26 12:30:00+00:00, Parameters({}))",
+    "start": "vDDDTypes(2027-01-26 12:15:00+00:00, Parameters({}))",
     "classification": "exclude",
     "rules": [
       "ris"
@@ -10227,17 +10205,6 @@
     "series_blocked": false
   },
   {
-    "uid": "7g155tl5rn1458hv153be7c4p8@google.com",
-    "summary": "Modèles économiques et sobriété",
-    "start": "vDDDTypes(2027-02-09 13:30:00+00:00, Parameters({}))",
-    "classification": "exclude",
-    "rules": [
-      "ris"
-    ],
-    "kept": false,
-    "series_blocked": false
-  },
-  {
     "uid": "up1gfcmu4ilfs786tj1q0mpcig@google.com",
     "summary": "Atelier",
     "start": "vDDDTypes(2027-02-09 15:00:00+00:00, Parameters({}))",
@@ -10370,7 +10337,7 @@
   {
     "uid": "edkr5hljk5st4q1cqekkk47jpg@google.com",
     "summary": "Modèles économiques et sobriété",
-    "start": "vDDDTypes(2027-02-16 13:30:00+00:00, Parameters({}))",
+    "start": "vDDDTypes(2027-02-16 13:00:00+00:00, Parameters({}))",
     "classification": "exclude",
     "rules": [
       "ris"
@@ -10401,14 +10368,14 @@
     "series_blocked": false
   },
   {
-    "uid": "rtjucqjlqhn1ghkoam1oh1h3nk@google.com",
-    "summary": "Atelier",
-    "start": "vDDDTypes(2027-02-17 14:00:00+00:00, Parameters({}))",
-    "classification": "keep",
+    "uid": "480nc3hrmbc8esdn8ptsbbh0l1@google.com",
+    "summary": "Modèles économiques et sobriété",
+    "start": "vDDDTypes(2027-02-17 14:15:00+00:00, Parameters({}))",
+    "classification": "exclude",
     "rules": [
-      "projet"
+      "ris"
     ],
-    "kept": true,
+    "kept": false,
     "series_blocked": false
   },
   {
@@ -10572,6 +10539,17 @@
       "commun-transitions"
     ],
     "kept": true,
+    "series_blocked": false
+  },
+  {
+    "uid": "1v38fg8fo2rsjasiak2mljd2dm@google.com",
+    "summary": "Modèles économiques et sobriété",
+    "start": "vDDDTypes(2027-03-03 13:00:00+00:00, Parameters({}))",
+    "classification": "exclude",
+    "rules": [
+      "ris"
+    ],
+    "kept": false,
     "series_blocked": false
   },
   {

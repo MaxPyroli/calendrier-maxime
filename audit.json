@@ -9813,17 +9813,6 @@
     "series_blocked": false
   },
   {
-    "uid": "27t1a64gj83kdqgh9lg7osp5fg@google.com",
-    "summary": "Conception systèmes transport et mobilité",
-    "start": "vDDDTypes(2027-01-13 14:30:00+00:00, Parameters({}))",
-    "classification": "exclude",
-    "rules": [
-      "conception-non-acost"
-    ],
-    "kept": false,
-    "series_blocked": false
-  },
-  {
     "uid": "6oea5rihfq74hk44tcsf3hraeg@google.com",
     "summary": "Données territoriales et de mobilité (3 groupes)",
     "start": "vDDDTypes(2027-01-14 08:30:00+00:00, Parameters({}))",
@@ -10114,6 +10103,17 @@
     "classification": "exclude",
     "rules": [
       "ris"
+    ],
+    "kept": false,
+    "series_blocked": false
+  },
+  {
+    "uid": "27t1a64gj83kdqgh9lg7osp5fg@google.com",
+    "summary": "Conception systèmes transport et mobilité",
+    "start": "vDDDTypes(2027-01-28 13:00:00+00:00, Parameters({}))",
+    "classification": "exclude",
+    "rules": [
+      "conception-non-acost"
     ],
     "kept": false,
     "series_blocked": false

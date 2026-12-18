@@ -1,36 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-12-16",
-   "restaurants": [
-    {
-     "name": "Restaurant Principal",
-     "items": [
-      {
-       "type": "Le Marché",
-       "label": "Pavé de lieu noir"
-      },
-      {
-       "type": "BBQ & Co",
-       "label": "Haché de veau"
-      },
-      {
-       "type": "Trattoria",
-       "label": "Mac and cheese"
-      },
-      {
-       "type": "Bistronomie",
-       "label": "Cheesburger / Frites"
-      },
-      {
-       "type": "Les Comptoirs",
-       "label": "Osso bucco de dinde"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-12-17",
    "restaurants": [
     {
@@ -79,6 +49,6 @@
    ]
   }
  ],
- "updated": "17/12/2026 à 22:59",
- "updatedAt": "2026-12-17T22:59+01:00"
+ "updated": "18/12/2026 à 06:12",
+ "updatedAt": "2026-12-18T06:12+01:00"
 }

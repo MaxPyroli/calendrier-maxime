@@ -9804,7 +9804,7 @@
   {
     "uid": "5me290mltapfosveuv08jendrk@google.com",
     "summary": "Circulations transnationales",
-    "start": "vDDDTypes(2027-01-13 12:00:00+00:00, Parameters({}))",
+    "start": "vDDDTypes(2027-01-13 11:30:00+00:00, Parameters({}))",
     "classification": "exclude",
     "rules": [
       "ris"

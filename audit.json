@@ -10597,6 +10597,17 @@
     "series_blocked": false
   },
   {
+    "uid": "0aba23qh1l1655kgjdrph9l5lb@google.com",
+    "summary": "Circulations transnationales : évaluation",
+    "start": "vDDDTypes(2027-03-18 08:00:00+00:00, Parameters({}))",
+    "classification": "exclude",
+    "rules": [
+      "ris"
+    ],
+    "kept": false,
+    "series_blocked": false
+  },
+  {
     "uid": "0ql3aq899kau9j4kltmee5es17@google.com",
     "summary": "Suivi mémoire M2 TRAME",
     "start": "vDDDTypes(2027-06-25 07:00:00+00:00, Parameters({}))",
